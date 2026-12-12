@@ -1,5 +1,8 @@
 # Repo Health Score
 
+[![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Repo%20Health%20Score-green?style=flat-square&logo=github)](https://github.com/marketplace/actions/repo-health-score)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
+
 A GitHub Action that scores your repository's health across 5 dimensions and generates a visual scorecard. Know exactly where your project stands — and what to fix.
 
 ## Quick Start
