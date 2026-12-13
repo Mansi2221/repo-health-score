@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -uo pipefail
 # Score: Dependencies (0-100)
 # Checks: lockfile present, manifest exists, no pinned-to-ancient versions
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -uo pipefail
 # Generate a shields.io badge URL based on the overall score
 
 score="${1:-0}"

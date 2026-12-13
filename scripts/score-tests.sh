@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -uo pipefail
 # Score: Testing (0-100)
 # Checks: test directory exists, CI runs tests, coverage config present
 

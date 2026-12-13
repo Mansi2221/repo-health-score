@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -uo pipefail
 # Score: Security (0-100)
 # Checks: .gitignore coverage, no hardcoded secrets, Dockerfile best practices, SECURITY.md
 

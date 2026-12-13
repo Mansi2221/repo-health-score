@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -uo pipefail
 # Score: CI/CD (0-100)
 # Checks: GitHub Actions present, linting, build, deploy, branch protection indicators
 

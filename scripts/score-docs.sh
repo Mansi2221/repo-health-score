@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+set -uo pipefail
 # Score: Documentation (0-100)
 # Checks: README, CONTRIBUTING, LICENSE, CHANGELOG, docs dir, code comments
 
